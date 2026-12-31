@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap 5 Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <style>
+    body
+    {
+        padding: 0px;
+        margin: 0 auto;
+        background-color: lightslategray;
+    }
+    .container
+    {
+        color: azure;
+    }
+    header
+    {
+        height: 100px;
+        background-color: rgb(0, 102, 255);
+    }
+    nav
+    {
+        line-height: 30px;
+        background-color: rgb(15, 157, 223);
+    }
+    .container > div >*
+    {
+        min-height: 300px;
+        background-color:rgba(0, 174, 255, 0.781);
+    }
+    .container > div > article
+    {
+        background-color: rgb(18, 155, 235);
+    }
+    footer
+    {
+        height: 50px;
+        background-color: rgba(255, 255, 255, 0.384);
+    }
+    .container > header >.logo > img 
+    {
+        width: 80px;
+        margin-top: 6px;
+    }
+    .card > img
+    {
+      object-fit: cover;
+      width: 100%;
+      height: 250px;
+      position: relative;
+     
+    }
+    .card > img:hover
+    {
+      transition: 2.5s;
+      width: 150px;
+
+    }
+    #carouselExampleInterval > .carousel-inner
+    {
+      width: 100%;
+
+    }
+    .fix-hinh{
+      object-fit: cover;
+      height: 400px;
+    }
+    .card > h2
+    {
+      position: absolute;
+      right: 0;
+
+      
+    }
+    footer
+    {
+      background-color: rgb(0, 217, 255);
+      margin-left: 10px;
+    }
+    
+  </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="row">
+            <div class="logo"><img src="logo-200.png" alt="">TRƯỜNG CAO ĐẴNG TRẦN ĐẠI NGHĨA</div>
+        </header>
+        <!-- nav -->
+        <nav class="row">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                  <a class="navbar-brand" href="http://127.0.0.1:5500/b2-bootstrap.html">
+                    <i class="bi bi-house-door-fill"></i>
+                    Trang chủ</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="thongtin.html">
+                            <i class="bi bi-newspaper"></i>
+                            Tin tức</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="baocao.html">
+                            <i class="bi bi-envelope"></i>
+                            Báo cao</a>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          <i class="bi bi-backpack"></i>
+                          Học sinh
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Thời khóa biểu</a></li>
+                          <li><a class="dropdown-item" href="#">Thông tin học</a></li>
+                          <li><a class="dropdown-item" href="tracudiem.html">tra cú điểm</a></li>
+                        </ul>
+                      </li>
+                      
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+        <!-- nav -->
+         <!-- carousel -->
+        <div class="row">
+          <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active" data-bs-interval="2000">
+                <img src="truong1.jpg" class="d-block w-100 fix-hinh" alt="...">
+              </div>
+              <div class="carousel-item" data-bs-interval="2000">
+                <img src="truong2.jpg" class="d-block w-100 fix-hinh" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="truong3.jpg" class="d-block w-100 fix-hinh" alt="...">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+        <!-- carousel -->
+        <!-- card -->
+        <div class="row mt-3">
+          <div class="col-4">
+            <div class="card mt-4"><h2>nghành điện</h2>
+              <img src="images trung.jpg" alt="">
+              
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card mt-4"><h2>nghành ô tô</h2>
+              <img src="TC-KTKT1.jpg" alt="">
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card mt-4"><h2>Tiếng Hàn</h2>
+              <img src="images khe.jpg" alt="">
+            </div>
+          </div>
+        </div>
+        <div class="row mt-3">
+          <div class="col-4">
+            <div class="card mt-4"><h2>nghành CNTT</h2>
+              <img src="images (9).jpg" alt="">
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card mt-4"><h2>nghành điện lạnh</h2>
+              <img src="images (10).jpg" alt="">
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="card mt-4"><h2>nghành Kế toán</h2>
+              <img src="images (11).jpg" alt="">
+            </div>
+          </div>
+        </div>
+        <!-- card -->
+        <!-- Modal -->
+         <div class="row">
+          <div class="container mt-3">
+            <h3>Đăng Nhập</h3>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+             click
+            </button>
+          </div>
+          
+          <!-- The Modal -->
+          <div class="modal" id="myModal">
+            <div class="modal-dialog">
+              <div class="modal-content">
+          
+                <!-- Modal Header -->
+                <div class="modal-header">
+                  <h4 class="modal-title">Đăng Nhập</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+          
+                <!-- Modal body -->
+                <div class="modal-body">
+                  Họ&Tên: <input type="text"><br>
+                  Mậtkhẩu:<input type="text">
+                </div>
+          
+                <!-- Modal footer -->
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                  <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Ok</button>
+                </div>
+          
+              </div>
+            </div>
+          </div>
+          
+         </div>
+         <!-- Modal -->
+        <!-- footer -->
+        <div class="row">
+          <div class="col-lg-9 col-md-6 footer__primary-group-item"><div class="footer__primary-item-title"> TRƯỜNG TRUNG CẤP KỸ THUẬT - KINH TẾ QUẬN 12 </div><div class="footer-addresses"><ul><li><u class="h6 font-weight-bold">Cơ sở 1</u></li><li>Địa chỉ: 592 Nguyễn Ảnh Thủ, Phường Trung Mỹ Tây</li><li>Điện thoại: (028) 37.189.289</li><li>Hotline: 08.88.77.50.50</li><li>Email: tuyensinh@dttec.edu.vn</li></ul><ul><li><u class="h6 font-weight-bold">Cơ sở 2</u></li><li>Địa chỉ: Số 36 Nguyễn Văn Vân (HT11), KP 3, Phường Tân Thới Hiệp</li><li>Điện thoại: (028) 37.189.289</li><li>Hotline: 08.88.77.50.50</li><li>Email: tuyensinh@dttec.edu.vn</li></ul></div></div>
+            <p class="text-center text-body-secondary">© 2026 TRƯỜNG TRẦN ĐẠI NGHĨA</p>
+        </footer>
+        <!-- footer -->
+    </div>
+</body>
+</html>
