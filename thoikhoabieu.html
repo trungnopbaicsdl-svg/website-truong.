@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap 5 Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <style>
+    body
+    {
+        padding: 0px;
+        margin: 0 auto;
+        background-color: lightslategray;
+    }
+    .container
+    {
+        color: azure;
+    }
+    header
+    {
+        height: 100px;
+        background-color: rgb(0, 102, 255);
+    }
+    nav
+    {
+        line-height: 30px;
+        background-color: rgb(15, 157, 223);
+    }
+    .container > div >*
+    {
+        min-height: 300px;
+        background-color:rgba(0, 174, 255, 0.781);
+    }
+    .container > div > article
+    {
+        background-color: rgb(18, 155, 235);
+    }
+    footer
+    {
+        height: 50px;
+        background-color: rgba(255, 255, 255, 0.384);
+    }
+    .container > header >.logo > img 
+    {
+        width: 80px;
+        margin-top: 6px;
+    }
+    .card > img
+    {
+      object-fit: cover;
+      width: 100%;
+      height: 250px;
+      position: relative;
+     
+    }
+    #carouselExampleInterval > .carousel-inner
+    {
+      width: 100%;
+
+    }
+    .fix-hinh{
+      object-fit: cover;
+      height: 400px;
+    }
+    .card > h2
+    {
+      position: absolute;
+      right: 0;
+
+      
+    }
+    footer
+    {
+      background-color: rgb(0, 217, 255);
+      margin-left: 10px;
+    }
+  
+
+  </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="row">
+            <div class="logo"><img src="logo-200.png" alt="">TRƯỜNG CAO ĐẴNG TRẦN ĐẠI NGHĨA</div>
+        </header>
+        <!-- nav -->
+        <nav class="row">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                  <a class="navbar-brand" href="b2-bootstrap.html">
+                    <i class="bi bi-house-door-fill"></i>
+                    Trang chủ</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/thongtin.html">
+                            <i class="bi bi-newspaper"></i>
+                            Tin tức</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-envelope"></i>
+                            Báo cao</a>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          <i class="bi bi-backpack"></i>
+                          Học sinh
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Thời khóa biểu</a></li>
+                          <li><a class="dropdown-item" href="#">Thông tin học</a></li>
+                          <li><a class="dropdown-item" href="#">tra cú điểm</a></li>
+                        </ul>
+                      </li>
+                      
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+        <!-- nav -->
+        <div class="row ">
+            <div class="col">
+              <div class="">
+                <h1>THỜI KHÓA BIỂU HỌC KÌ</h1>
+                
+               <table border="2px" style="color: rgb(255, 255, 255);"width="1050px">
+                <tr>
+                   <th>x</th>
+                   <th>x</th>
+                   <th>x</th>
+                   <th>x</th>
+                </tr>
+                <tr>
+                    <td>x</td>
+                    <td>x</td>
+                    <td>x</td>
+                    <td>x</td>
+                </tr>
+                <tr>
+                    <td>x</td>
+                    <td>x</td>
+                    <td>x</td>
+                    <td>x</td>
+                </tr>
+                <tr>
+                    <td>x</td>
+                    <td>x</td>
+                    <td>x</td>
+                    <td>x</td>
+                </tr>
+                <tr>
+                    <td>x</td>
+                    <td>x</td>
+                    <td>x</td>
+                    <td>x</td>
+                </tr>
+               </table>
+         </div>
+        <!-- footer -->
+        <div class="row">
+          <footer class="py-1 my-5"> 
+            <ul class="nav justify-content-center border-bottom pb-3 mb-2"> 
+              <li class="nav-item"><a href="http://127.0.0.1:5500/b2-bootstrap.html" class="nav-link px-2 text-body-secondary">Home</a></li> 
+              <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Features</a></li> 
+              <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Pricing</a></li> 
+              <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li> 
+              <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li> 
+            </ul> 
+            <p class="text-center text-body-secondary">© 2026 TRƯỜNG TRẦN ĐẠI NGHĨA</p>
+        </footer>
+        <!-- footer -->
+    </div>
+</body>
+</html>
+

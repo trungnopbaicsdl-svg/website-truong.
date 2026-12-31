@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap 5 Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <style>
+    body
+    {
+        padding: 0px;
+        margin: 0 auto;
+        background-color: lightslategray;
+    }
+    .container
+    {
+        color: azure;
+    }
+    header
+    {
+        height: 100px;
+        background-color: rgb(0, 102, 255);
+    }
+    nav
+    {
+        line-height: 30px;
+        background-color: rgb(15, 157, 223);
+    }
+    .container > div >*
+    {
+        min-height: 300px;
+        background-color:rgba(0, 174, 255, 0.781);
+    }
+    .container > div > article
+    {
+        background-color: rgb(18, 155, 235);
+    }
+    footer
+    {
+        height: 50px;
+        background-color: rgba(255, 255, 255, 0.384);
+    }
+    .container > header >.logo > img 
+    {
+        width: 80px;
+        margin-top: 6px;
+    }
+    .card > img
+    {
+      object-fit: cover;
+      width: 100%;
+      height: 250px;
+      position: relative;
+     
+    }
+    #carouselExampleInterval > .carousel-inner
+    {
+      width: 100%;
+
+    }
+    .fix-hinh{
+      object-fit: cover;
+      height: 400px;
+    }
+    .card > h2
+    {
+      position: absolute;
+      right: 0;
+
+      
+    }
+    footer
+    {
+      background-color: rgb(0, 217, 255);
+      margin-left: 10px;
+    }
+  
+
+  </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="row">
+            <div class="logo"><img src="logo-200.png" alt="">TRƯỜNG CAO ĐẴNG TRẦN ĐẠI NGHĨA</div>
+        </header>
+        <!-- nav -->
+        <nav class="row">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                  <a class="navbar-brand" href="b2-bootstrap.html">
+                    <i class="bi bi-house-door-fill"></i>
+                    Trang chủ</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/thongtin.html">
+                            <i class="bi bi-newspaper"></i>
+                            Tin tức</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-envelope"></i>
+                            Báo cao</a>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          <i class="bi bi-backpack"></i>
+                          Học sinh
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Thời khóa biểu</a></li>
+                          <li><a class="dropdown-item" href="#">Thông tin học</a></li>
+                          <li><a class="dropdown-item" href="tracudiem.html">tra cú điểm</a></li>
+                        </ul>
+                      </li>
+                      
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+        <!-- nav -->
+        <div class="row ">
+            <div class="col">
+              <div class="card ">
+                <main class="school-listing"><section><div class="container-fluid body__section_wrapper_full">
+                    <div class="body__section-box-full mb-5 mt-5">
+                        <h2 class="body__section_title-full">THÔNG BÁO HỌC SINH</h2>
+                    </div><!----><div class="row body__section_article_list">
+                        <div class="col-lg-4 col-md-6 col-xs-6 col-sm-12 body__section_article_item">
+                            <article class="card mb-1 card__article_item" data-reveal="">
+                                <a href="/bai-viet/lich-thi-hoc-ky-i-lan-1-dot-1-nam-hoc-2026-2027-1793930331" class="">
+                                    <div class="card__article_image"><img src="hinh/loa.png" alt="LỊCH THI HỌC KỲ I - LẦN 1 - ĐỢT 1 NĂM HỌC 2026 - 2027" class="card-img-top card__article_image" loading="lazy"></div><div class="card-body"><p class="card__article_date"><time datetime="2026-11-06T01:58:51.689Z">06/11/2026</time><!----></p><h4 class="card-title">LỊCH THI HỌC KỲ I - LẦN 1 - ĐỢT 1 NĂM HỌC 2026 - 2027</h4>
+                                    </div>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-xs-6 col-sm-12 body__section_article_item"><article class="card mb-1 card__article_item" data-reveal="">
+                            <a href="/bai-viet/thong-bao-nhan-giay-chung-nhan-tot-nghiep-tam-thoi-khoa-12b-1791509271" class=""><div class="card__article_image">
+                                <img src="hinh/loa.png" alt="THÔNG BÁO NHẬN GIẤY CHỨNG NHẬN TỐT NGHIỆP TẠM THỜI KHÓA 12B" class="card-img-top card__article_image" loading="lazy"></div>
+                                <div class="card-body"><p class="card__article_date">
+                                    <time datetime="2026-10-09T01:27:51.107Z">20/10/2026</time><!----></p>
+                                    <h4 class="card-title">THÔNG BÁO NHẬN GIẤY CHỨNG NHẬN TỐT NGHIỆP TẠM THỜI KHÓA 13B</h4>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-6 col-sm-12 body__section_article_item">
+                                    <article class="card mb-1 card__article_item" data-reveal=""><a href="/bai-viet/thong-bao-ket-qua-thi-tot-nghiep-khoa-12b-lan-2-1790318011" class="">
+                                        <div class="card__article_image"><img src="hinh/loa.png" alt="THÔNG BÁO KẾT QUẢ THI TỐT NGHIỆP KHÓA 12B – LẦN 2" class="card-img-top card__article_image" loading="lazy"></div>
+                                        <div class="card-body"><p class="card__article_date"><time datetime="2026-09-25T06:33:31.268Z">25/09/2026</time><!---->
+                                        </p><h4 class="card-title">THÔNG BÁO KẾT QUẢ THI TỐT NGHIỆP KHÓA 13B – LẦN 3</h4>
+                                    </div>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-xs-6 col-sm-12 body__section_article_item">
+                            <article class="card mb-1 card__article_item" data-reveal="">
+                                <a href="/bai-viet/thong-bao-lich-thi-lan-2-chuong-trinh-giao-duc-ky-nang-mem-1788773716" class="">
+                                    <div class="card__article_image"><img src="hinh/loa.png" alt="Thông báo Lịch thi lần 2 chương trình giáo dục kỹ năng mềm" class="card-img-top card__article_image" loading="lazy"></div>
+                                    <div class="card-body">
+                                        <p class="card__article_date">
+                                            <time datetime="2026-09-07T09:35:16.040Z">07/09/2026</time>
+                                        <!----></p><h4 class="card-title">Thông báo Lịch thi lần 3 chương trình giáo dục kỹ năng mềm</h4>
+                                    </div>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-xs-6 col-sm-12 body__section_article_item"><article class="card mb-1 card__article_item" data-reveal="">
+                            <a href="/bai-viet/thong-bao-ve-viec-phuc-khao-bai-thi-tot-nghiep-va-dang-ky-du-thi-lai-tot-nghiep-lan-2-1788773592" class="">
+                                <div class="card__article_image">
+                                    <img src="hinh/loa.png" alt="Thông báo về việc phúc khảo bài thi tốt nghiệp và đăng ký dự thi lại tốt nghiệp lần 2" class="card-img-top card__article_image" loading="lazy">
+                                </div>
+                                <div class="card-body">
+                                    <p class="card__article_date">
+                                        <time datetime="2026-09-07T09:33:12.390Z">07/09/2026</time><!---->
+                                    </p>
+                                    <h4 class="card-title">Thông báo về việc phúc khảo bài thi tốt nghiệp và đăng ký dự thi lại tốt nghiệp lần 3</h4>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-6 col-sm-12 body__section_article_item">
+                        <article class="card mb-1 card__article_item" data-reveal="">
+                            <a href="/bai-viet/thong-bao-ket-qua-thi-tn-khoa-12b-1788772145" class="">
+                            <div class="card__article_image">
+                                <img src="hinh/loa.png" alt="THÔNG BÁO KẾT QUẢ THI TN KHÓA 12B" class="card-img-top card__article_image" loading="lazy">
+                            </div>
+                            <div class="card-body"><p class="card__article_date">
+                                <time datetime="2026-09-07T09:09:05.670Z">08/010/2026</time><!---->
+                            </p><h4 class="card-title">THÔNG BÁO KẾT QUẢ THI TN KHÓA 13B</h4>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </div>
+        <nav class=" nav justify-content-center">
+            <ul class="pagination py-2 my-2">
+                <li class="page-item"><a class="page-link" href="baocao.html">Previous</a></li>
+                <li class="page-item"><a class="page-link" href="baocao.html">1</a></li>
+                <li class="page-item"><a class="page-link" href="thongbao2.html">2</a></li>
+                <li class="page-item"><a class="page-link" href="thongbao3.html">3</a></li>
+                <li class="page-item"><a class="page-link" href="baocao.html">Next</a></li>
+              </ul>
+            </nav>
+           
+         </div>
+        <!-- footer -->
+        <div class="row">
+            <div class="col-lg-9 col-md-6 footer__primary-group-item"><div class="footer__primary-item-title"> TRƯỜNG TRUNG CẤP KỸ THUẬT - KINH TẾ QUẬN 12 </div><div class="footer-addresses"><ul><li><u class="h6 font-weight-bold">Cơ sở 1</u></li><li>Địa chỉ: 592 Nguyễn Ảnh Thủ, Phường Trung Mỹ Tây</li><li>Điện thoại: (028) 37.189.289</li><li>Hotline: 08.88.77.50.50</li><li>Email: tuyensinh@dttec.edu.vn</li></ul><ul><li><u class="h6 font-weight-bold">Cơ sở 2</u></li><li>Địa chỉ: Số 36 Nguyễn Văn Vân (HT11), KP 3, Phường Tân Thới Hiệp</li><li>Điện thoại: (028) 37.189.289</li><li>Hotline: 08.88.77.50.50</li><li>Email: tuyensinh@dttec.edu.vn</li></ul></div></div>
+            <p class="text-center text-body-secondary">© 2026 TRƯỜNG TRẦN ĐẠI NGHĨA</p>
+        </footer>
+        <!-- footer -->
+    </div>
+</body>
+</html>

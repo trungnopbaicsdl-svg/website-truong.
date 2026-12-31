@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap 5 Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <style>
+    body
+    {
+        padding: 0px;
+        margin: 0 auto;
+        background-color: lightslategray;
+    }
+    .container
+    {
+        color: azure;
+    }
+    header
+    {
+        height: 100px;
+        background-color: rgb(0, 102, 255);
+    }
+    nav
+    {
+        line-height: 30px;
+        background-color: rgb(15, 157, 223);
+    }
+    .container > div >*
+    {
+        min-height: 300px;
+        background-color:rgba(0, 174, 255, 0.781);
+    }
+    .container > div > article
+    {
+        background-color: rgb(18, 155, 235);
+    }
+    footer
+    {
+        height: 50px;
+        background-color: rgba(255, 255, 255, 0.384);
+    }
+    .container > header >.logo > img 
+    {
+        width: 80px;
+        margin-top: 6px;
+    }
+    .card > img
+    {
+      object-fit: cover;
+      width: 100%;
+      height: 250px;
+      position: relative;
+     
+    }
+    #carouselExampleInterval > .carousel-inner
+    {
+      width: 100%;
+
+    }
+    .fix-hinh{
+      object-fit: cover;
+      height: 400px;
+    }
+    .card > h2
+    {
+      position: absolute;
+      right: 0;
+
+      
+    }
+    footer
+    {
+      background-color: rgb(0, 217, 255);
+      margin-left: 10px;
+    }
+   
+  </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="row">
+            <div class="logo"><img src="logo-200.png" alt="">TRƯỜNG CAO ĐẴNG TRẦN ĐẠI NGHĨA</div>
+        </header>
+        <!-- nav -->
+        <nav class="row">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                  <a class="navbar-brand" href="b2-bootstrap.html">
+                    <i class="bi bi-house-door-fill"></i>
+                    Trang chủ</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/thongtin.html">
+                            <i class="bi bi-newspaper"></i>
+                            Tin tức</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="baocao.html">
+                            <i class="bi bi-envelope"></i>
+                            Báo cao</a>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          <i class="bi bi-backpack"></i>
+                          Học sinh
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Thời khóa biểu</a></li>
+                          <li><a class="dropdown-item" href="#">Thông tin học</a></li>
+                          <li><a class="dropdown-item" href="tracudiem.html">tra cú điểm</a></li>
+                        </ul>
+                      </li>
+                      
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+        <!-- nav -->
+        <div class="row ">
+            <div class="col">
+              <div class="card ">
+                <div class="page__id_content" data-reveal=""><div class="page__id_content_group">
+                  <div class="page__id_content_description"><article><p class="ql-align-center">
+                    <strong style="color: rgb(255, 0, 0);" >TRƯỜNG TRUNG CẤP KINH TẾ - KỸ THUẬT QUẬN 12</strong>
+                  </p>
+                  <p class="ql-align-center">
+                    <strong style="color: rgb(255, 0, 0);">DISTRICT TWELVE TECHNICAL ECONOMIC COLLEGE (DTTEC)</strong>
+                  </p><p><strong style="color: rgb(0, 0, 0);">Hiệu trưởng</strong>
+                    <span style="color: rgb(0, 0, 0);">:&nbsp;Trần Nguyên Thục</span>
+                  </p>
+                  <p>
+                    <strong style="color: rgb(0, 0, 0);">Phó Hiệu trưởng</strong>
+                    <span style="color: rgb(0, 0, 0);">:&nbsp;&nbsp;Trần Văn Mừng</span>
+                  </p>
+                  <p>
+                    <strong style="color: rgb(0, 0, 0);">Phó Hiệu trưởng</strong>
+                    <span style="color: rgb(0, 0, 0);">:&nbsp;&nbsp;Trần Thanh Tùng</span>
+                  </p>
+                  <p>
+                    <strong style="color: rgb(0, 0, 0);">Điện thoại</strong>
+                    <span style="color: rgb(0, 0, 0);">:&nbsp;(028)37.185.939 - (028)37.189.289</span>
+                  </p>
+                  <p>
+                    <strong>Email</strong>:&nbsp;<a href="mailto:ktktquan12@dttec.edu.vn" target="_blank" style="color: rgb(0, 102, 204);">
+                      <strong><em>ktktquan12@dttec.edu.vn</em></strong>
+                    </a>
+                  </p>
+                  <p>
+                    <strong style="color: rgb(0, 0, 0);">Website</strong>
+                    <span style="color: rgb(0, 0, 0);">&nbsp;:&nbsp;</span>
+                    <a href="https://dttec.edu.vn/" target="_blank" style="color: rgb(0, 102, 204);">
+                      <strong><em>www.dttec.edu.vn</em>
+                      </strong>
+                    </a>
+                  </p>
+                  <p>
+                    <strong style="color: rgb(0, 0, 0);">Địa chỉ</strong>
+                    <span style="color: rgb(0, 0, 0);">:&nbsp;</span>
+                  </p>
+                  <p>
+                    <strong style="color: rgb(0, 0, 0);">     - CS1:</strong>
+                    <span style="color: rgb(0, 0, 0);">&nbsp;</span>
+                    <a href="https://www.google.com/maps/place/592+Nguy%E1%BB%85n+%E1%BA%A2nh+Th%E1%BB%A7,+Trung+M%E1%BB%B9+T%C3%A2y,+Qu%E1%BA%ADn+12,+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh,+Vi%E1%BB%87t+Nam/@10.8592578,106.6074686,17z/data=!3m1!4b1!4m6!3m5!1s0x31752a3e1f41f851:0x8ec3f771679f1f19!8m2!3d10.8592525!4d106.6100435!16s%2Fg%2F11nnkpvy66?hl=vi-VN" target="_blank" style="color: rgb(0, 102, 204);"><strong><em>592 Nguyễn Ảnh Thủ, Phường Trung Mỹ Tây, Quận 12, Tp.Hồ Chí Minh</em></strong></a></p><p><strong style="color: rgb(0, 0, 0);">     - CS2:</strong><span style="color: rgb(0, 0, 0);">&nbsp;</span><a href="https://www.google.com/maps/place/Tr%C6%B0%E1%BB%9Dng+Trung+C%E1%BA%A5p+kinh+T%E1%BA%BF+k%E1%BB%B9+Thu%E1%BA%ADt+Q12+(CS2)/@10.8773839,106.6323556,17.25z/data=!4m6!3m5!1s0x317529fe0b42f269:0xd4747f2779b6374a!8m2!3d10.8773772!4d106.6339313!16s%2Fg%2F11b6q324qm?hl=vi-VN" target="_blank" style="color: rgb(0, 102, 204);"><strong><em>36 HT11, KP3, Phường Hiệp Thành, Quận 12, Tp.Hồ Chí Minh</em></strong></a></p><p><strong style="color: rgb(0, 0, 0);">Lịch sử phát triển</strong></p><p><span style="color: rgb(0, 0, 0);">     - Trường Trung cấp Kinh tế - Kỹ thuật Quận 12 (TCKTKTQ12 – tên giao dịch bằng tiếng Anh: Technical Economic College) được thành lập ngày 20 tháng 11 năm 2012 theo Quyết định số 5921 của Ủy ban nhân dân Tp.Hồ Chí Minh trên cơ sở nâng cấp Trung tâm dạy nghề Quận 12.</span></p><p><span style="color: rgb(0, 0, 0);">     - Trung tâm dạy nghề Quận 12 nguyên là Trung tâm dạy nghề Hóc Môn được thành lập ngày 30/7/1985 và được đổi tên thành Trung tâm dạy nghề Quận 12 vào 4/1997. Qua 27 năm xây dựng và phát triển, đơn vị đã đạt được 8 cờ thi đua xuất sắc của Bộ Giáo dục và Ủy ban nhân dân Thành phố; 16 bằng khen&nbsp;của Thủ tướng Chính phủ, Bộ Giáo dục và Đào tạo, Bộ Lao động – Thương binh và Xã hội, Ủy ban nhân dân Thành phố; Huân chương lao động Hạng 3 (1999); Huân chương lao động hạng 2 (2009).</span></p><p><span style="color: rgb(0, 0, 0);">Hiện nay, cơ cấu tổ chức của trường bao gồm</span></p><p><strong style="color: rgb(0, 0, 0);"><em>Phòng ban chức năng:</em></strong></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Phòng&nbsp;Tổ chức -&nbsp;Hành chính&nbsp;</span></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Phòng Đào tạo - Khảo thí</span></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Phòng Kế hoạch - Tài chính</span></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Phòng Công tác học sinh</span></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Phòng Thanh tra - Đảm bảo chất lượng</span></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Phòng Quản trị thiết bị và Cơ sở vật chất</span></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Phòng Tuyển sinh và Quan hệ doanh nghiệp</span></p><p><strong style="color: rgb(0, 0, 0);"><em>Các khoa:</em></strong></p><p><span style="color: rgb(0, 0, 0);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Khoa Công nghệ thông tin</span></p><p><span style="color: rgb(0, 0, 0);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Khoa Kinh tế</span></p><p><span style="color: rgb(0, 0, 0);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Khoa Cơ bản</span></p><p><span style="color: rgb(0, 0, 0);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Khoa Cơ khí động lực</span></p><p><span style="color: rgb(0, 0, 0);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Khoa Du lịch - Nhà hàng khách sạn&nbsp;</span></p><p><span style="color: rgb(0, 0, 0);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Khoa Công nghệ điện - Điện lạnh</span></p><p><strong style="color: rgb(0, 0, 0);"><em>Các trung tâm:</em></strong></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Trung tâm Đào tạo lái xe và dạy nghề ngắn hạn </span></p><p><strong style="color: rgb(0, 0, 0);">Các tổ chức hoạt động xã hội:</strong></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Chi bộ.</span></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Công đoàn.</span></p><p><span style="color: rgb(0, 0, 0);">     -&nbsp;Đoàn thanh niên.</span></p><p><span style="color: rgb(0, 0, 0);">     
+                  -&nbsp;Hội khuyến học.</span>
+                </p>
+                <p>
+                  <span style="color: rgb(0, 0, 0);">     -&nbsp;Hội cha mẹ học sinh.</span>
+                </p>
+                <p class="ql-align-right"><br></p></article></div></div>
+                </div>
+            </div>
+           
+         </div>
+        <!-- footer -->
+        <div class="row">
+          <div class="col-lg-9 col-md-6 footer__primary-group-item"><div class="footer__primary-item-title"> TRƯỜNG TRUNG CẤP KỸ THUẬT - KINH TẾ QUẬN 12 </div><div class="footer-addresses"><ul><li><u class="h6 font-weight-bold">Cơ sở 1</u></li><li>Địa chỉ: 592 Nguyễn Ảnh Thủ, Phường Trung Mỹ Tây</li><li>Điện thoại: (028) 37.189.289</li><li>Hotline: 08.88.77.50.50</li><li>Email: tuyensinh@dttec.edu.vn</li></ul><ul><li><u class="h6 font-weight-bold">Cơ sở 2</u></li><li>Địa chỉ: Số 36 Nguyễn Văn Vân (HT11), KP 3, Phường Tân Thới Hiệp</li><li>Điện thoại: (028) 37.189.289</li><li>Hotline: 08.88.77.50.50</li><li>Email: tuyensinh@dttec.edu.vn</li></ul></div></div>
+            <p class="text-center text-body-secondary">© 2026 TRƯỜNG TRẦN ĐẠI NGHĨA</p>
+        </footer>
+        <!-- footer -->
+    </div>
+</body>
+</html>

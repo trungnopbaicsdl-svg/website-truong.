@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang web</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+         .content{
+            margin: auto;
+            width: 1200px;
+         }
+
+         .content > header{
+            background-color: aqua;
+            
+            height: 100px;
+            position: relative;
+
+         }
+         .content > header > .action
+         {
+            right: 10px;
+            top: 40px;
+            position: absolute;
+
+         }
+         .content > nav
+         {
+            background-color: aquamarine;
+            height: 30px;
+         }
+         .content > nav > ul > li{
+            list-style: none;
+         }
+         .content > nav > ul > li > a{
+            text-decoration: none;
+         }
+         .content > nav > ul
+         
+         {
+            display: flex;
+            gap: 100px;
+            justify-content: center;
+            align-items: center;
+            
+         }
+         .content > footer{
+            background-color: rgb(217, 255, 0);
+            height: 60px;
+         }
+         main > section > .listproduct > #data
+         {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: 420px;
+            gap: 20px;
+            border-radius: 8px;
+            text-align: center;
+
+         }
+         main > section > .listproduct > #data > .product
+         {
+            background-color: rgb(255, 255, 255);
+            width: 250px;
+            border: 1px solid red;
+
+         }
+         main > section > .listproduct > h2
+         {
+            text-align: center;
+            font-weight: bolder;
+            color: rgb(255, 0, 0);
+            margin-top: 20px;
+         }
+         #Tin > .listproduct > #data
+         {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            grid-template-rows: 420px;
+            gap: 200px;
+         }
+         #KM > .listproduct > #data
+         {
+            display: grid;
+            grid-template-columns: auto;
+            grid-template-rows: 420px;
+         }
+         #KM
+         {
+            grid-column: 1 / -1;
+         }
+         hr{
+            margin-top: 10px;
+         }
+         main > section > .listproduct > #data > .product > img
+         {
+            width: 100%;
+            object-fit: cover;
+            display: block;
+         }
+
+        section
+        {
+            background-color: rgba(199, 218, 235, 0.863);
+           
+        }
+        .content{
+            background-color: rgb(1, 4, 7);
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <header>
+            <div class="logo">
+            <img src="logo-shop-hoa-7.jpg" alt=""width="100px" height="100px">
+           </div>
+        <div class="action">
+            Đăng Nhập | Đăng Ký
+        </div>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="/http://">Trang Chủ</a></li>
+                <li><a href="/http://">Giới Thiệu</a></li>
+                <li><a href="/http://">Sản Phẩm</a></li>
+                <li><a href="/http://">Tin Tức</a></li>
+                <li><a href="/http://">Liên Hệ</a></li>
+            </ol>
+        </nav>
+        <main>
+            <section>
+                <div class="listproduct">
+                    <h2>SP Ban Chay</h2>
+                <div id="data">
+
+                <div class="product">
+                <h2>hoa hong</h2>
+                <img src="11597_only-rose--size--bong.jpg" alt="">
+                <h1>Gia: 1.000.000</h1>
+                </div>
+                
+                <div class="product">
+                    <h2>Hoa hong do</h2>
+                <img src="images T.jpg" alt="">
+                <h1>Gia: 500.000</h1>
+                </div>
+                
+                <div class="product">
+                    <h2>hoa Hue</h2>
+                <img src="images.jpg" alt="">
+                <h1>Gia: 30.000</h1>
+                </div>
+                
+                <div class="product">
+                    <h2>hoa hong</h2>
+                    <img src="cay-hoa-giay-phot-hong-02.jpg" alt="">
+                    <h1>Gia: 50.000</h1>
+                </div>
+            </div>
+        </div>
+        </section>
+        <section>
+            <div class="listproduct">
+                <h2>SP NOI BAT</h2>
+            <div id="data">
+
+            <div class="product">
+                <h2>hoa cuc cam
+                </h2>
+                    <img src="images (5).jpg" alt="">
+                    <h1>Gia: 20.000</h1>
+                
+            </div>
+            
+            <div class="product">
+                <h2>hoa giay</h2>
+                <img src="images (6).jpg" alt="">
+                <h1>Gia: 100.000</h1>
+            </div>
+            
+            <div class="product">
+                <h2>hoa cuc xanh</h2>
+                    <img src="bo-hoa-tuoi-dep-152-1707.jpg" alt="">
+                    <h1>Gia: 200.000</h1>
+            </div>
+            
+            <div class="product">
+                <h2>hoa cuc xanh la</h2>
+                    <img src="images (8).jpg" alt="">
+                    <h1>Gia: 50.000</h1>
+            </div>
+        </div>
+    </div>
+    </section>
+    <section id="Tin">
+        <div class="listproduct">
+            <h2>huong dan cham sac hoa</h2>
+        <div id="data">
+
+        <div class="product">
+            <h2>1. Tưới nước đúng cách
+
+                Tưới vào sáng sớm hoặc chiều mát.
+                
+                Giữ đất đủ ẩm, không để úng nước.
+                
+                Kiểm tra độ ẩm đất trước khi tưới.</h2>
+        </div>
+        <div class="product">
+            <h2>2. Cung cấp ánh sáng
+
+                Đặt hoa ở nơi có ánh sáng phù hợp.
+                
+                Hoa hướng dương, hoa hồng cần nhiều ánh sáng.
+                
+                Hoa lan cần ánh sáng nhẹ hoặc ánh sáng gián tiếp tùy giống.</h2>
+        </div>
+        <div class="product">
+            <h2>3. Bón phân định kỳ
+
+                Sử dụng phân hữu cơ hoặc phân chuyên dụng cho hoa.
+                
+                Bón theo liều lượng hướng dẫn.
+                
+                Không bón quá nhiều vì có thể làm cháy rễ.</h2>
+        </div>
+    </div>
+</div>
+</section>
+<section id="KM">
+    <div class="listproduct">
+        <h2>KM</h2>
+    <div id="data">
+
+    
+</div>
+</div>
+</section>
+        </main>
+        <footer>
+            <hr>
+            <p> &copy;2026 Nguyen Thanh Trung</p>
+            <p>Email:....</p>
+            <p>SD:.......</p>
+        </footer>
+    </div>
+</body>
+</html>
